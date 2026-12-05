@@ -25,7 +25,7 @@ I lead [Yeying Lab](https://github.com/YeyingLab), with <a href="https://github.
 I received my Ph.D. from NUS ECE, supervised by [Prof. Robby T. Tan](http://tanrobby.github.io/), and previously interned at <img src="/files/adobe.png" alt="Adobe" width="20" height="20"> [Adobe Research](https://research.adobe.com/), mentored by [Dr. Connelly Barnes](http://www.connellybarnes.com/work/) and [Dr. Eli Shechtman](https://scholar.google.com/citations?user=B_FTboQAAAAJ). I hold an M.Sc. from NUS ECE and a B.Eng. from <img src="/files/UESTC.png" alt="UESTC" width="20.842" height="20"> [UESTC](https://en.uestc.edu.cn/).
 
 I have published papers at top international venues including SIGGRAPH Asia, CVPR, ICCV, ECCV, ICML, NeurIPS, ICLR and ACL, with <a href='https://scholar.google.com/citations?user=Z8PYhA4AAAAJ' target="_blank"><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="Google Scholar citations"></a> <a href='https://scholar.google.com/citations?user=Z8PYhA4AAAAJ' target="_blank"><img src="https://img.shields.io/endpoint?url={{ hurl | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=h-index" alt="Google Scholar h-index"></a>.
-I have organized **5 workshops**, **1 tutorial** and **2 NTIRE challenges** at CVPR, ECCV and AAAI, and given **30 invited talks**, 9 of them at CVPR, ICCV, ICLR and AAAI, with 2 more upcoming.
+I have organized **5 workshops**, **1 tutorial** and **2 NTIRE challenges** at CVPR, ECCV and AAAI, and given **31 invited talks**, 9 of them at CVPR, ICCV, ICLR and AAAI, with 1 more upcoming.
 📢 I'm hiring 6-month research interns in [world models](https://www.linkedin.com/jobs/view/4471500956/) and [coding agents](https://www.linkedin.com/jobs/view/4486774656/) in Singapore, and through [Tencent campus recruiting](https://join.qq.com/post_detail.html?postid=1210646470286783493) in China ([details](https://zhuanlan.zhihu.com/p/2070315664162689467)).
 
 # Research {#research}
@@ -173,7 +173,32 @@ function _applyProjFilter() {
   <tbody>
 
 
-    <!-- Wizard -->
+    <!-- UnboundRun -->
+    <tr class="project-row" data-proj-cat="world-model" data-proj-role="corr-author proj-lead">
+      <td class="thumb">
+        <div class="video-wrap" style="position:relative;">
+          <span class="venue-badge">arXiv 2026</span>
+          <video autoplay loop muted playsinline style="width:100%; height:auto; display:block;">
+            <source src="https://yeyinglab.github.io/UnboundRun/assets/media/oil-memory.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </td>
+      <td class="info">
+        <a href="https://yeyinglab.github.io/UnboundRun/">
+          <span class="papertitle_just">UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory</span>
+        </a><br>
+        Xiyao Deng, Zhiyang Deng, Xingyi Yang<sup class="corr-lead">†</sup>, <strong>Yeying Jin</strong><sup class="corr-lead">†‡</sup><br>
+        <div class="links">
+          <a class="pill" href="https://yeyinglab.github.io/UnboundRun/">Project</a>
+          <a class="pill" href="https://arxiv.org/abs/2612.02942">arXiv</a>
+          <a href="https://github.com/YeyingLab/UnboundRun"><img src="https://img.shields.io/github/stars/YeyingLab/UnboundRun?style=social&label=%E2%98%85" alt="GitHub stars"></a>
+          <a class="pill" href="https://huggingface.co/YeyingLab/UnboundRun">Model</a>
+        </div>
+        <span class="sub" style="display:block; margin-top:8px; line-height:1.5;">Run an endless parkour course that keeps growing, at 40 FPS on three GPUs; 3D visibility-guided memory cuts revisit LPIPS from 0.380 to 0.314.</span>
+      </td>
+    </tr>
+
+    <!-- MaLiang -->
     <tr class="project-row" data-proj-cat="world-model" data-proj-role="corr-author proj-lead">
       <td class="thumb">
         <div class="video-wrap" style="position:relative;">
@@ -190,12 +215,15 @@ function _applyProjFilter() {
         Zhiyang Deng<sup class="eq-contrib">*</sup>, Shushan Xu<sup class="eq-contrib">*</sup>, <strong>Yeying Jin</strong><sup class="corr-lead">†‡</sup><br>
         <div class="links">
           <a class="pill" href="https://yeyinglab.github.io/MaLiang/">Project</a>
+          <a class="pill" href="https://arxiv.org/abs/2611.35782">arXiv</a>
           <a href="https://github.com/YeyingLab/MaLiang"><img src="https://img.shields.io/github/stars/YeyingLab/MaLiang?style=social&label=%E2%98%85" alt="GitHub stars"></a>
-          <a class="pill" href="https://huggingface.co/15y6u87/MaLiang">Model</a>
+          <a class="pill" href="https://huggingface.co/YeyingLab/MaLiang">Model</a>
         </div>
         <span class="sub" style="display:block; margin-top:8px; line-height:1.5;">Paint a map, and the world follows: the game writes one number per pixel, and a 5B video model paints it live at 22 FPS on one GPU.</span>
       </td>
     </tr>
+
+    <!-- Wizard -->
     <tr class="project-row" data-proj-cat="world-model" data-proj-role="corr-author proj-lead">
       <td class="thumb">
         <div class="video-wrap" style="position:relative;">
@@ -209,12 +237,13 @@ function _applyProjFilter() {
         <a href="https://wyzardwu.github.io/wizard/">
           <span class="papertitle_just">Wizard: Manipulate Any World in Real Time via Agentic Control</span>
         </a><br>
-        Yuzhe Wu<sup class="eq-contrib">*</sup>, Zijun Lin<sup class="eq-contrib">*</sup>, <strong>Yeying Jin</strong><sup class="corr-lead">†‡</sup><br>
+        Yuzhe Wu<sup class="eq-contrib">*</sup>, Zijun Lin<sup class="eq-contrib">*</sup>, Cheston Tan, Bihan Wen, <strong>Yeying Jin</strong><sup class="corr-lead">†‡</sup><br>
         <div class="links">
           <a class="pill" href="https://wyzardwu.github.io/wizard/">Project</a>
           <a class="pill" href="https://arxiv.org/abs/2610.40339">arXiv</a>
+          <a href="https://github.com/YeyingLab/Wizard"><img src="https://img.shields.io/github/stars/YeyingLab/Wizard?style=social&label=%E2%98%85" alt="GitHub stars"></a>
         </div>
-        <span class="sub" style="display:block; margin-top:8px; line-height:1.5;">Reshape any world in plain language: agents build proxies that a video model renders at 24 FPS in 2 steps.</span>
+        <span class="sub" style="display:block; margin-top:8px; line-height:1.5;">Reshape any world in plain language: agents build proxies that a video model renders at 20 FPS in 2 steps.</span>
       </td>
     </tr>
 
@@ -229,12 +258,12 @@ function _applyProjFilter() {
         </div>
       </td>
       <td class="info">
-        <a href="https://teawhite.cn/GameCrafter/">
+        <a href="https://yeyinglab.github.io/GameCrafter/">
           <span class="papertitle_just">GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation</span>
         </a><br>
         Zhiyang Deng<sup class="eq-contrib">*</sup>, Xiyao Deng<sup class="eq-contrib">*</sup>, <strong>Yeying Jin</strong><sup class="corr-lead">†‡</sup><br>
         <div class="links">
-          <a class="pill" href="https://teawhite.cn/GameCrafter/">Project</a>
+          <a class="pill" href="https://yeyinglab.github.io/GameCrafter/">Project</a>
           <a class="pill" href="https://github.com/YeyingLab/GameCrafter/blob/main/paper/GameCrafter.pdf">Paper</a>
           <a href="https://github.com/YeyingLab/GameCrafter"><img src="https://img.shields.io/github/stars/YeyingLab/GameCrafter?style=social&label=%E2%98%85" alt="GitHub stars"></a>
         </div>
@@ -253,15 +282,14 @@ function _applyProjFilter() {
         </div>
       </td>
       <td class="info">
-        <a href="https://teawhite.cn/ActionRoPE/">
+        <a href="https://yeyinglab.github.io/ActionRoPE/">
           <span class="papertitle_just">ActionRoPE: Action as Coordinates for Spatially Consistent Control in Planar-Camera Game World Models</span>
         </a><br>
         Zhiyang Deng, Yuzhe Wu, Zijun Lin, <strong>Yeying Jin</strong><sup class="corr-lead">†‡</sup><br>
         <div class="links">
-          <a class="pill" href="https://teawhite.cn/ActionRoPE/">Project</a>
+          <a class="pill" href="https://yeyinglab.github.io/ActionRoPE/">Project</a>
           <a class="pill" href="https://arxiv.org/abs/2610.25861">arXiv</a>
           <a href="https://github.com/YeyingLab/ActionRoPE"><img src="https://img.shields.io/github/stars/YeyingLab/ActionRoPE?style=social&label=%E2%98%85" alt="GitHub stars"></a>
-          <a class="pill" href="https://huggingface.co/teawhite/ActionRoPE">Model</a>
         </div>
         <span class="sub" style="display:block; margin-top:8px; line-height:1.5;">Encodes actions as world-coordinate rotary positions: 66% less revisit drift than the best baseline, on 1.3B–33B backbones.</span>
       </td>
@@ -279,13 +307,13 @@ function _applyProjFilter() {
         <a href="https://jimntu.github.io/gamedirector/">
           <span class="papertitle_just">GameDirector: Decoupling Gameplay Logic from Rendering for Player-Configurable Game World Models</span>
         </a><br>
-        Zijun Lin, Zhiyang Deng, Yuzhe Wu, Bihan Wen, <strong>Yeying Jin</strong><sup class="corr-lead">†‡</sup><br>
+        Zijun Lin<sup class="eq-contrib">*</sup>, Zhiyang Deng<sup class="eq-contrib">*</sup>, Yuzhe Wu, Bihan Wen, <strong>Yeying Jin</strong><sup class="corr-lead">†‡</sup><br>
         <div class="links">
           <a class="pill" href="https://jimntu.github.io/gamedirector/">Project</a>
           <a class="pill" href="https://arxiv.org/abs/2609.25652">arXiv</a>
-          <a href="https://github.com/Jimntu/GameDirector_code"><img src="https://img.shields.io/github/stars/Jimntu/GameDirector_code?style=social&label=%E2%98%85" alt="GitHub stars"></a>
-          <a class="pill" href="https://huggingface.co/onepiece1999/GameDirector">Model</a>
-          <a class="pill" href="https://huggingface.co/datasets/onepiece1999/GameDirector-Training-Data">Dataset</a>
+          <a href="https://github.com/YeyingLab/GameDirector"><img src="https://img.shields.io/github/stars/YeyingLab/GameDirector?style=social&label=%E2%98%85" alt="GitHub stars"></a>
+          <a class="pill" href="https://huggingface.co/YeyingLab/GameDirector">Model</a>
+          <a class="pill" href="https://huggingface.co/datasets/YeyingLab/GameDirector-Training-Data">Dataset</a>
         </div>
         <span class="sub" style="display:block; margin-top:8px; line-height:1.5;">An agent runs game rules, states and NPC tactics; a video world model renders them, raising boss action quality by 39.9%+.</span>
       </td>
@@ -307,8 +335,6 @@ function _applyProjFilter() {
         <div class="links">
           <a class="pill" href="https://danzer1xxxxchan.github.io/H3-World/">Project</a>
           <a class="pill" href="https://arxiv.org/abs/2609.01560">arXiv</a>
-          <a href="https://github.com/YeyingLab/H3-World"><img src="https://img.shields.io/github/stars/YeyingLab/H3-World?style=social&label=%E2%98%85" alt="GitHub stars"></a>
-          <a class="pill" href="https://mp.weixin.qq.com/s/BzcLaXzD3AAS73LZXtTY6Q">Link</a>
         </div>
         <span class="sub" style="display:block; margin-top:8px; line-height:1.5;">Turns a video generator's language understanding into character and camera control with only 0.199% trainable parameters.</span>
       </td>
@@ -323,12 +349,12 @@ function _applyProjFilter() {
         </div>
       </td>
       <td class="info">
-        <a href="https://teawhite.cn/worldmind_projectpage/">
+        <a href="https://yeyinglab.github.io/WorldMind/">
           <span class="papertitle_just">WorldMind: Decoupled Game World Model for State-Aware NPC Behavior</span>
         </a><br>
         Zhiyang Deng, Boran Zhang, Danze Chen, <strong>Yeying Jin</strong><sup class="corr-lead">†‡</sup><br>
         <div class="links">
-          <a class="pill" href="https://teawhite.cn/worldmind_projectpage/">Project</a>
+          <a class="pill" href="https://yeyinglab.github.io/WorldMind/">Project</a>
           <a class="pill" href="https://arxiv.org/abs/2608.21439">arXiv</a>
           <a href="https://github.com/YeyingLab/WorldMind"><img src="https://img.shields.io/github/stars/YeyingLab/WorldMind?style=social&label=%E2%98%85" alt="GitHub stars"></a>
         </div>
@@ -352,9 +378,9 @@ function _applyProjFilter() {
         <div class="links">
           <a class="pill" href="https://jimntu.github.io/stateplay_page/">Project</a>
           <a class="pill" href="https://arxiv.org/abs/2607.26754">arXiv</a>
-          <a href="https://github.com/Jimntu/StatePlay"><img src="https://img.shields.io/github/stars/Jimntu/StatePlay?style=social&label=%E2%98%85" alt="GitHub stars"></a>
-          <a class="pill" href="https://huggingface.co/onepiece1999/StatePlay">Model</a>
-          <a class="pill" href="https://huggingface.co/datasets/onepiece1999/StatePlay-Dataset">Dataset</a>
+          <a href="https://github.com/YeyingLab/StatePlay"><img src="https://img.shields.io/github/stars/YeyingLab/StatePlay?style=social&label=%E2%98%85" alt="GitHub stars"></a>
+          <a class="pill" href="https://huggingface.co/YeyingLab/StatePlay">Model</a>
+          <a class="pill" href="https://huggingface.co/datasets/YeyingLab/StatePlay-Dataset">Dataset</a>
         </div>
         <span class="sub" style="display:block; margin-top:8px; line-height:1.5;">Jointly generates frames and internal game states (health, meters, timers), improving mechanics fidelity by 18.6%.</span>
       </td>
@@ -369,18 +395,18 @@ function _applyProjFilter() {
         </div>
       </td>
       <td class="info">
-        <a href="https://inv-wzq.github.io/ReactiveGWM/">
+        <a href="https://yeyinglab.github.io/ReactiveGWM/">
           <span class="papertitle_just">ReactiveGWM: Flexible Control and NPC Reactivity in Game World Models</span>
         </a><br>
         Zeqing Wang, Danze Chen, Zhaohu Xing, Zizhao Tong, Yinhan Zhang, Xingyi Yang<sup class="corr-lead">†</sup>, <strong>Yeying Jin</strong><sup class="corr-lead">†‡</sup><br>
         <div class="links">
-          <a class="pill" href="https://inv-wzq.github.io/ReactiveGWM/">Project</a>
+          <a class="pill" href="https://yeyinglab.github.io/ReactiveGWM/">Project</a>
           <a class="pill" href="https://arxiv.org/abs/2605.15256">arXiv</a>
           <a href="https://github.com/YeyingLab/ReactiveGWM"><img src="https://img.shields.io/github/stars/YeyingLab/ReactiveGWM?style=social&label=%E2%98%85" alt="GitHub stars"></a>
-          <a class="pill" href="https://huggingface.co/INV-WZQ/ReactiveGWM-Models">Model</a>
-          <a class="pill" href="https://huggingface.co/datasets/INV-WZQ/ReactiveGWM-Datasets">Dataset</a>
+          <a class="pill" href="https://huggingface.co/YeyingLab/ReactiveGWM-v2-Models">Model</a>
+          <a class="pill" href="https://huggingface.co/datasets/YeyingLab/ReactiveGWM-v2-Datasets">Dataset</a>
         </div>
-        <span class="sub" style="display:block; margin-top:8px; line-height:1.5;">NPCs follow high-level strategies (Offense / Defense / Control), transferring zero-shot to unseen games.</span>
+        <span class="sub" style="display:block; margin-top:8px; line-height:1.5;">Assign player or NPC roles to any character at start, and one model simulates both player-controlled moves and reactive NPC responses.</span>
       </td>
     </tr>
     <tr class="project-row" data-proj-cat="world-model" data-proj-role="corr-author proj-lead">
@@ -393,16 +419,16 @@ function _applyProjFilter() {
         </div>
       </td>
       <td class="info">
-        <a href="https://z2tong.github.io/SCOPE/">
+        <a href="https://yeyinglab.github.io/SCOPE/">
           <span class="papertitle_just">SCOPE: Simulating Cross-game Operations in Playable Environments for FPS World Models</span>
         </a><br>
         Zizhao Tong, <strong>Yeying Jin</strong><sup class="corr-lead">†‡</sup>, Hongfeng Lai, Zeqing Wang, Zhaohu Xing, Kexu Cheng, Haoran Xu, Zhao Pu, Shangwen Zhu, Ruili Feng, Jian Zhao, Yan Zhang, Hao Tang, Ling Shao<sup class="corr-lead">†</sup><br>
         <div class="links">
-          <a class="pill" href="https://z2tong.github.io/SCOPE/">Project</a>
+          <a class="pill" href="https://yeyinglab.github.io/SCOPE/">Project</a>
           <a class="pill" href="https://arxiv.org/abs/2605.23345">arXiv</a>
           <a href="https://github.com/YeyingLab/SCOPE"><img src="https://img.shields.io/github/stars/YeyingLab/SCOPE?style=social&label=%E2%98%85" alt="GitHub stars"></a>
-          <a class="pill" href="https://huggingface.co/zizhaotong/SCOPE">Model</a>
-          <a class="pill" href="https://huggingface.co/collections/zizhaotong/crossfps">Dataset</a>
+          <a class="pill" href="https://huggingface.co/YeyingLab/SCOPE">Model</a>
+          <a class="pill" href="https://huggingface.co/datasets/YeyingLab/CrossFPS-train">Dataset</a>
           <a class="pill" href="https://mp.weixin.qq.com/s/G-MkB84-rH8rEVT3m4UPTw">Link</a>
         </div>
         <span class="sub" style="display:block; margin-top:8px; line-height:1.5;">An interactive FPS world model trained on CrossFPS, the first multi-game FPS dataset: 69K clips, 7 titles, 10-DoF controls.</span>
@@ -421,7 +447,7 @@ function _applyProjFilter() {
         <a href="https://matrixteam-ai.github.io/pages/Incanation">
           <span class="papertitle_just">Incantation: Natural Language as the Action Interface for Multi-Entity Video World Models</span>
         </a><br>
-        Shangwen Zhu, Qianyu Peng, Zhao Pu, Zhilei Shu, Xiangrui Ke, Zhaohu Xing, Zizhao Tong, Zeqing Wang, Xinyu Cui, Huangji Wang, Jian Zhao, <strong>Yeying Jin</strong><sup class="corr-lead">‡</sup>, Fan Cheng<sup class="corr-lead">†</sup>, Ruili Feng<sup class="corr-lead">†</sup><br>
+        Shangwen Zhu<sup class="eq-contrib">*</sup>, Qianyu Peng<sup class="eq-contrib">*</sup>, Zhao Pu<sup class="eq-contrib">*</sup>, Zhilei Shu, Xiangrui Ke, Zhaohu Xing, Zizhao Tong, Zeqing Wang, Xinyu Cui, Zian Zheng, Huangji Wang, Jian Zhao, <strong>Yeying Jin</strong><sup class="corr-lead">‡</sup>, Fan Cheng<sup class="corr-lead">†</sup>, Ruili Feng<sup class="corr-lead">†</sup><br>
         <div class="links">
           <a class="pill" href="https://matrixteam-ai.github.io/pages/Incanation">Project</a>
           <a class="pill" href="https://arxiv.org/abs/2605.18601">arXiv</a>
@@ -763,7 +789,9 @@ function resetPubFilters() {
   <em>ACM MM</em>, 2026, Rio de Janeiro, Brazil <br>
 <a href="https://arxiv.org/abs/2609.04120">arXiv</a>
 |
-<a href="https://boomvvt.github.io/boomvvt/">Project</a>
+<a href="https://github.com/YeyingLab/BooM-VVT"><img src="https://img.shields.io/github/stars/YeyingLab/BooM-VVT?style=social&label=%E2%98%85"></a>
+|
+<a href="https://yeyinglab.github.io/BooM-VVT/">Project</a>
 <p></p>
 <p>Mask-free video try-on learned from image-level pseudo data; released with the OmniView dataset.</p>
 </td>
@@ -782,7 +810,7 @@ function resetPubFilters() {
 </div>
 </td>
 <td valign="top" width="80%">
-  <a href="https://wwwtaylor.github.io/StoryEngine">
+  <a href="https://yeyinglab.github.io/StoryEngine/">
     <papertitle_just>StoryEngine: A State-Grounded Agentic Framework for Video Storytelling</papertitle_just>
   </a>
   <br>
@@ -793,7 +821,7 @@ function resetPubFilters() {
 |
 <a href="https://github.com/YeyingLab/StoryEngine"><img src="https://img.shields.io/github/stars/YeyingLab/StoryEngine?style=social&label=%E2%98%85"></a>
 |
-<a href="https://wwwtaylor.github.io/StoryEngine">Project</a>
+<a href="https://yeyinglab.github.io/StoryEngine/">Project</a>
 <p></p>
 <p>Tracks story state across shots so each event carries forward, keeping long multi-shot videos causally coherent.</p>
 </td>
@@ -2381,7 +2409,7 @@ accv22_defog_stop()
 </table>
 
 # Invited Talks {#invited-talks}
-<p class="section-count"><strong>9</strong> talks at CVPR, ICCV, ICLR and AAAI, among <strong>30</strong> invited talks given, plus <strong>2</strong> upcoming.</p>
+<p class="section-count"><strong>9</strong> talks at CVPR, ICCV, ICLR and AAAI, among <strong>31</strong> invited talks given, plus <strong>1</strong> upcoming.</p>
 <div class="pub-filters">
   <button class="pub-filter-btn talk-filter-btn active" data-cat="all" onclick="filterTalks('all')">All</button>
   <button class="pub-filter-btn talk-filter-btn" data-cat="world-model" onclick="filterTalks('world-model')">World Models</button>
@@ -2423,9 +2451,9 @@ function filterTalks(cat) {
  </tr>
    <tr class="year-row" data-year="2026"><td colspan="3">2026</td></tr>
  <tr data-talk-cat="world-model">
-    <td><a href="https://asia.siggraph.org/2026/">SIGGRAPH Asia 2026</a> Workshop <span class="tag-upcoming">Upcoming</span></td>
+    <td><a href="https://asia.siggraph.org/2026/">SIGGRAPH Asia 2026</a> Workshop</td>
     <td>Toward Playable Generative Worlds: Consistent Mechanics and Controllable Interaction</td>
-    <td><span class="dt">Dec</span><br><span class="vn">Kuala Lumpur, Malaysia</span></td>
+    <td><span class="dt">Dec 2</span><br><span class="vn">Kuala Lumpur, Malaysia</span></td>
  </tr>
  <tr data-talk-cat="world-model">
     <td>NUS CEG5304 Deep Learning Guest Lecture<br><span class="inv">invited by <a href="https://xuyu0010.wixsite.com/xuyu0010">Yuecong Xu</a></span></td>
