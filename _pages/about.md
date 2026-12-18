@@ -275,7 +275,7 @@ function _applyProjFilter() {
     <tr class="project-row" data-proj-cat="world-model" data-proj-role="corr-author proj-lead">
       <td class="thumb">
         <div class="video-wrap" style="position:relative;">
-          <span class="venue-badge">arXiv 2026</span>
+          <span class="venue-badge">ICLR 2027</span>
           <video autoplay loop muted playsinline style="width:100%; height:auto; display:block;">
             <source src="./files/actionrope_demo.mp4" type="video/mp4" />
           </video>
@@ -297,7 +297,7 @@ function _applyProjFilter() {
     <tr class="project-row" data-proj-cat="world-model" data-proj-role="corr-author proj-lead">
       <td class="thumb">
         <div class="video-wrap" style="position:relative;">
-          <span class="venue-badge">arXiv 2026</span>
+          <span class="venue-badge">ICLR 2027</span>
           <video autoplay loop muted playsinline style="width:100%; height:auto; display:block;">
             <source src="./files/gamedirector_demo.mp4" type="video/mp4" />
           </video>
@@ -321,7 +321,7 @@ function _applyProjFilter() {
     <tr class="project-row" data-proj-cat="world-model" data-proj-role="corr-author proj-lead">
       <td class="thumb">
         <div class="video-wrap" style="position:relative;">
-          <span class="venue-badge">arXiv 2026</span>
+          <span class="venue-badge">ICLR 2027</span>
           <video autoplay loop muted playsinline style="width:100%; height:auto; display:block;">
             <source src="./files/h3world_demo.mp4" type="video/mp4" />
           </video>
@@ -342,7 +342,7 @@ function _applyProjFilter() {
     <tr class="project-row" data-proj-cat="world-model" data-proj-role="corr-author proj-lead">
       <td class="thumb">
         <div class="video-wrap" style="position:relative;">
-          <span class="venue-badge">arXiv 2026</span>
+          <span class="venue-badge">AAAI 2027</span>
           <video autoplay loop muted playsinline style="width:100%; height:auto; display:block;">
             <source src="./files/worldmind_demo.mp4" type="video/mp4" />
           </video>
@@ -388,7 +388,7 @@ function _applyProjFilter() {
     <tr class="project-row" data-proj-cat="world-model" data-proj-role="corr-author proj-lead">
       <td class="thumb">
         <div class="video-wrap" style="position:relative;">
-          <span class="venue-badge">arXiv 2026</span>
+          <span class="venue-badge">ICLR 2027</span>
           <video autoplay loop muted playsinline style="width:100%; height:auto; display:block;">
             <source src="./files/reactivegwm_demo.mp4" type="video/mp4" />
           </video>
