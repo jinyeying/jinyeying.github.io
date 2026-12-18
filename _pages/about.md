@@ -328,12 +328,12 @@ function _applyProjFilter() {
         </div>
       </td>
       <td class="info">
-        <a href="https://danzer1xxxxchan.github.io/H3-World/">
+        <a href="https://yeyinglab.github.io/H3-World/">
           <span class="papertitle_just">H3-World: Turning Language Understanding into World Control</span>
         </a><br>
         Danze Chen<sup class="eq-contrib">*</sup>, Zeqing Wang<sup class="eq-contrib">*</sup>, Ziyue Lin, Xingyi Yang<sup class="corr-lead">†</sup>, <strong>Yeying Jin</strong><sup class="corr-lead">†‡</sup><br>
         <div class="links">
-          <a class="pill" href="https://danzer1xxxxchan.github.io/H3-World/">Project</a>
+          <a class="pill" href="https://yeyinglab.github.io/H3-World/">Project</a>
           <a class="pill" href="https://arxiv.org/abs/2609.01560">arXiv</a>
           <a href="https://github.com/YeyingLab/H3-World"><img src="https://img.shields.io/github/stars/YeyingLab/H3-World?style=social&label=%E2%98%85" alt="GitHub stars"></a>
         </div>
