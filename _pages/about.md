@@ -275,7 +275,7 @@ function _applyProjFilter() {
     <tr class="project-row" data-proj-cat="world-model" data-proj-role="corr-author proj-lead">
       <td class="thumb">
         <div class="video-wrap" style="position:relative;">
-          <span class="venue-badge">arXiv 2026</span>
+          <span class="venue-badge">ICLR 2027</span>
           <video autoplay loop muted playsinline style="width:100%; height:auto; display:block;">
             <source src="./files/actionrope_demo.mp4" type="video/mp4" />
           </video>
@@ -297,7 +297,7 @@ function _applyProjFilter() {
     <tr class="project-row" data-proj-cat="world-model" data-proj-role="corr-author proj-lead">
       <td class="thumb">
         <div class="video-wrap" style="position:relative;">
-          <span class="venue-badge">arXiv 2026</span>
+          <span class="venue-badge">ICLR 2027</span>
           <video autoplay loop muted playsinline style="width:100%; height:auto; display:block;">
             <source src="./files/gamedirector_demo.mp4" type="video/mp4" />
           </video>
@@ -321,20 +321,21 @@ function _applyProjFilter() {
     <tr class="project-row" data-proj-cat="world-model" data-proj-role="corr-author proj-lead">
       <td class="thumb">
         <div class="video-wrap" style="position:relative;">
-          <span class="venue-badge">arXiv 2026</span>
+          <span class="venue-badge">ICLR 2027</span>
           <video autoplay loop muted playsinline style="width:100%; height:auto; display:block;">
             <source src="./files/h3world_demo.mp4" type="video/mp4" />
           </video>
         </div>
       </td>
       <td class="info">
-        <a href="https://danzer1xxxxchan.github.io/H3-World/">
+        <a href="https://yeyinglab.github.io/H3-World/">
           <span class="papertitle_just">H3-World: Turning Language Understanding into World Control</span>
         </a><br>
         Danze Chen<sup class="eq-contrib">*</sup>, Zeqing Wang<sup class="eq-contrib">*</sup>, Ziyue Lin, Xingyi Yang<sup class="corr-lead">†</sup>, <strong>Yeying Jin</strong><sup class="corr-lead">†‡</sup><br>
         <div class="links">
-          <a class="pill" href="https://danzer1xxxxchan.github.io/H3-World/">Project</a>
+          <a class="pill" href="https://yeyinglab.github.io/H3-World/">Project</a>
           <a class="pill" href="https://arxiv.org/abs/2609.01560">arXiv</a>
+          <a href="https://github.com/YeyingLab/H3-World"><img src="https://img.shields.io/github/stars/YeyingLab/H3-World?style=social&label=%E2%98%85" alt="GitHub stars"></a>
         </div>
         <span class="sub" style="display:block; margin-top:8px; line-height:1.5;">Turns a video generator's language understanding into character and camera control with only 0.199% trainable parameters.</span>
       </td>
@@ -342,7 +343,7 @@ function _applyProjFilter() {
     <tr class="project-row" data-proj-cat="world-model" data-proj-role="corr-author proj-lead">
       <td class="thumb">
         <div class="video-wrap" style="position:relative;">
-          <span class="venue-badge">arXiv 2026</span>
+          <span class="venue-badge">AAAI 2027</span>
           <video autoplay loop muted playsinline style="width:100%; height:auto; display:block;">
             <source src="./files/worldmind_demo.mp4" type="video/mp4" />
           </video>
@@ -388,7 +389,7 @@ function _applyProjFilter() {
     <tr class="project-row" data-proj-cat="world-model" data-proj-role="corr-author proj-lead">
       <td class="thumb">
         <div class="video-wrap" style="position:relative;">
-          <span class="venue-badge">arXiv 2026</span>
+          <span class="venue-badge">ICLR 2027</span>
           <video autoplay loop muted playsinline style="width:100%; height:auto; display:block;">
             <source src="./files/reactivegwm_demo.mp4" type="video/mp4" />
           </video>
