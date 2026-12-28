@@ -264,7 +264,7 @@ function _applyProjFilter() {
         Zhiyang Deng<sup class="eq-contrib">*</sup>, Xiyao Deng<sup class="eq-contrib">*</sup>, <strong>Yeying Jin</strong><sup class="corr-lead">†‡</sup><br>
         <div class="links">
           <a class="pill" href="https://yeyinglab.github.io/GameCrafter/">Project</a>
-          <a class="pill" href="https://github.com/YeyingLab/GameCrafter/blob/main/paper/GameCrafter.pdf">Paper</a>
+          <a class="pill" href="https://arxiv.org/abs/2612.31544">arXiv</a>
           <a href="https://github.com/YeyingLab/GameCrafter"><img src="https://img.shields.io/github/stars/YeyingLab/GameCrafter?style=social&label=%E2%98%85" alt="GitHub stars"></a>
         </div>
         <span class="sub" style="display:block; margin-top:8px; line-height:1.5;">One prompt builds a multi-gameplay 3D game world; best overall score (87.77) on a ten-task benchmark.</span>
